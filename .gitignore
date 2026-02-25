@@ -1,0 +1,6 @@
+# Private config — never commit
+.zshrc.private
+
+# macOS
+.DS_Store
+._*

@@ -1,0 +1,8 @@
+# Copy this file to .zshrc.private and fill in your values.
+# .zshrc.private is gitignored — never commit it.
+
+# PostgreSQL local development database
+LOCAL_DB_NAME=my_app_local
+LOCAL_DB_PASSWORD=your_password_here
+LOCAL_DB_PORT=5432
+LOCAL_DB_USER=root_local
